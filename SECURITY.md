@@ -1,6 +1,6 @@
 # Security
 
-Catchlight AppleStorage is where an iPhone or a Mac keeps Catchlight's encrypted Takes and the key that opens them. The database holds every Take sealed on its own with AES-256-GCM, and the key sits in the Keychain, wrapped by the Secure Enclave where the device has one, never synced and never sent anywhere. There's no backend and there are no analytics, so if this goes wrong there's nothing else standing between someone's notes and whoever is looking. If you've found a way past it, we want to hear about it.
+Catchlight AppleStorage is where an iPhone or a Mac keeps Catchlight's encrypted Takes and the key that opens them. The database holds every Take sealed on its own with AES-256-GCM, and the key sits in the Keychain, wrapped by the Secure Enclave where the device has one, never synced and never sent anywhere. There's no server of ours and there are no analytics, so if this goes wrong there's nothing else standing between someone's notes and whoever is looking. If you've found a way past it, we want to hear about it.
 
 ## Reporting a vulnerability
 
