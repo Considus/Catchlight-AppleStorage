@@ -20,7 +20,7 @@ The Keychain tests skip outside a signed app. If your change touches the Keychai
 ## Pull requests
 
 - Every PR has to pass `swift test` with no regressions, and say how many tests ran.
-- No analytics, no telemetry, nothing sent off the device. Ever.
+- No analytics, no telemetry, no network calls, nothing sent to us. Ever. And don't add any new way for data to leave the device, or send more by the ways it already does.
 - Keychain items never sync to iCloud and only open while the device is unlocked.
 - Follow the code style that's already there, comments included, since most of them record something that broke on a real device.
 - No third-party dependencies without talking about it first.
